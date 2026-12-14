@@ -5,7 +5,7 @@ export const PAPERS = [
   {
     year: 2026,
     selected: true,
-    summary: 'todo', // shown after the title in the home page's Select Work list
+    summary: "we analyzed over 185 million Spotify tracks to see how much AI music is on music streaming platforms (Hint: it's over 50% now!).",
     title: 'An Empirical Analysis of AI Slop in Music Streaming',
     href: 'https://arxiv.org/abs/2606.18052',
     authors: <><b>Stanley Wu</b>, Josephine Passananti, Viresh Mittal, Wenxin Ding, Haitao Zheng, Ben Y. Zhao</>,
@@ -17,7 +17,7 @@ export const PAPERS = [
   {
     year: 2026,
     selected: true,
-    summary: 'todo', // shown after the title in the home page's Select Work list
+    summary: "using a T2I model's image output distribution to determine whether it is derived from an existing model via fine-tuning.",
     title: 'Identifying Provenance of Generative Text-to-Image Models',
     href: 'https://www.usenix.org/conference/usenixsecurity26/presentation/ha',
     authors: <>Anna Yoo Jeong Ha, Wenxin Ding, <b>Stanley Wu</b>, Shawn Shan, Haitao Zheng, Ben Y. Zhao</>,
@@ -30,7 +30,7 @@ export const PAPERS = [
   {
     year: 2025,
     selected: true,
-    summary: 'todo', // shown after the title in the home page's Select Work list
+    summary: "T2I model training pipelines can be poisoned via adversarial examples that cause automatic VLM captioning systems to produce wrong text.",
     title: 'On the Feasibility of Poisoning Text-to-Image AI Models via Adversarial Mislabeling',
     href: 'https://arxiv.org/abs/2506.21874',
     authors: <><b>Stanley Wu</b>, Ronik Bhaskar, Anna Yoo Jeong Ha, Shawn Shan, Haitao Zheng, Ben Y. Zhao</>,
@@ -53,7 +53,7 @@ export const PAPERS = [
   {
     year: 2024,
     selected: true,
-    summary: 'todo', // shown after the title in the home page's Select Work list
+    summary: 'widely adopted tool that studies how changes to training images affect what generative models learn and produce.',
     title: 'Nightshade: Prompt-Specific Poisoning Attacks on Text-to-Image Generative Models',
     href: 'https://arxiv.org/abs/2310.13828',
     authors: <>Shawn Shan, Wenxin Ding, Josephine Passananti, <b>Stanley Wu</b>, Haitao Zheng, Ben Y. Zhao</>,
