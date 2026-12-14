@@ -1,8 +1,8 @@
-import Header from './header/Header'
+import Header from '../components/Header'
 import Head from 'next/head';
-import Research from './research/Research'
+import Research from '../components/Research'
 import CssBaseline from "@mui/material/CssBaseline";
-import InteractiveButton from './components/interactive-button';
+import InteractiveButton from '../components/InteractiveButton';
 import { createTheme, ThemeProvider } from '@mui/material/styles'
 
 const theme = createTheme({

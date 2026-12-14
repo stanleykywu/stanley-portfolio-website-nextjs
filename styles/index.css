@@ -2,6 +2,11 @@ html {
     scroll-behavior: smooth;
 }
 
+/* Disable pull-to-refresh and overscroll bounce */
+html, body {
+    overscroll-behavior-y: none;
+}
+
 ::-webkit-scrollbar {
     display: none;
 }

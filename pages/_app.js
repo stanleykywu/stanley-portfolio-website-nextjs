@@ -1,5 +1,5 @@
-import './index.css'
-import Layout from './components/layout.jsx'
+import '../styles/index.css'
+import Layout from '../components/Layout'
 import App from 'next/app';
 
 export default class MyApp extends App {

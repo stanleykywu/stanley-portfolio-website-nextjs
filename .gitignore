@@ -39,3 +39,8 @@ jspm_packages
 
 # Environment variable files
 .env
+# Static export output
+out
+
+# DS_Store
+**/.DS_Store

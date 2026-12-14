@@ -1,19 +1,20 @@
 import React from 'react'
-import CTA from './cta/CTA'
+import CTA from './CTA'
+import { CONTENT_MAX_WIDTH } from './constants'
 import { Container, Grid, Avatar, ListItem, List } from '@mui/material'
 import useMediaQuery from '@mui/material/useMediaQuery';
 import { useTheme } from '@mui/material/styles';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faLinkedin, faGithub, faGoodreads, faXTwitter } from '@fortawesome/free-brands-svg-icons';
-import { faLocationDot, faEnvelope, faGraduationCap, faFilePdf } from '@fortawesome/free-solid-svg-icons'
+import { faLinkedin, faGithub, faXTwitter } from '@fortawesome/free-brands-svg-icons';
+import { faLocationDot, faGraduationCap, faFilePdf } from '@fortawesome/free-solid-svg-icons'
 
 const Header = () => {
   const theme = useTheme();
   const isMobile = useMediaQuery(theme.breakpoints.down('xs'));
 
   return (
-    <Container id='home' align='center'>
-      <Grid container display={(isMobile) ? 'block' : 'flex'} direction={(isMobile) ? 'column' : "row"} justifyContent="center" paddingTop={12}>
+    <Container id='home' align='center' maxWidth={false} sx={{ maxWidth: CONTENT_MAX_WIDTH }}>
+      <Grid container display={(isMobile) ? 'block' : 'flex'} direction={(isMobile) ? 'column' : "row"} justifyContent="center" paddingTop={10}>
         <Grid item md={4} paddingTop={2}>
           <Avatar alt='Stanley Wu' src="/static/headshot-2025.webp" variant='circular' sx={{ width: '300px', height: '300px' }} />
           <CTA />
@@ -30,14 +31,6 @@ const Header = () => {
                     <FontAwesomeIcon icon={faLocationDot} style={{ color: "#005587" }}></FontAwesomeIcon>
                   </i>
                   Chicago, IL
-                </ListItem>
-                <ListItem>
-                  <a href='mailto: stanleywu+w@cs.uchicago.edu' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>
-                    <i style={{ marginRight: "5px" }}>
-                      <FontAwesomeIcon icon={faEnvelope} style={{ color: "#005587" }}></FontAwesomeIcon>
-                    </i>
-                    Email
-                  </a>
                 </ListItem>
                 <ListItem>
                   <a href="/static/cv.pdf" locale={false} target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>
@@ -81,14 +74,6 @@ const Header = () => {
                       <FontAwesomeIcon icon={faXTwitter} style={{ color: "black" }}></FontAwesomeIcon>
                     </i>
                     Twitter
-                  </a>
-                </ListItem>
-                <ListItem>
-                  <a href='https://goodreads.com/stanleywu' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>
-                    <i style={{ marginRight: "5px" }}>
-                      <FontAwesomeIcon icon={faGoodreads} style={{ color: "#553b08" }}></FontAwesomeIcon>
-                    </i>
-                    goodreads
                   </a>
                 </ListItem>
               </List>
