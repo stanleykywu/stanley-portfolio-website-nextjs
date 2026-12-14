@@ -41,11 +41,19 @@ const Research = () => {
               <Grid item xs={2} md={1} justifyContent="left" />
               <Grid item xs={10} md={11} style={{ marginBottom: "20px" }}>
                 <div>
-                  <a href="..." target="_blank" rel="noopener noreferrer" className="link-no-underline">
+                  <a href="https://www.usenix.org/conference/usenixsecurity26/presentation/ha" target="_blank" rel="noopener noreferrer" className="link-no-underline">
                     <strong style={{ color: "#005587", fontWeight: 700 }}>Identifying Provenance of Generative Text-to-Image Models<br /></strong>
                   </a>
                   Anna Yoo Jeong Ha, Wenxin Ding, <b>Stanley Wu</b>, Shawn Shan, Haitao Zheng, Ben Y. Zhao<br />
                   <em>Proceedings of USENIX Security Symposium</em><br />
+                  <div style={{ display: "flex", flexDirection: "row", alignItems: "center" }}>
+                    <Button variant='contained' disableElevation href='https://www.usenix.org/system/files/usenixsecurity26-ha.pdf' target='_blank' rel="noopener noreferrer" sx={{ display: 'flex', flexDirection: 'column', backgroundColor: 'gray', marginTop: '10px', marginRight: "10px", padding: '0px 5px', minWidth: 0, textTransform: 'none' }} className='slight__pdfhover'>
+                      pdf
+                    </Button>
+                    <Button variant='contained' disableElevation href='https://github.com/annayjha/Model-Provenance' target='_blank' rel="noopener noreferrer" sx={{ display: 'flex', flexDirection: 'column', backgroundColor: '#F4cBB2', color: '#000', marginTop: '10px', marginRight: "10px", padding: '0px 5px', minWidth: 0, textTransform: 'none' }} className='slight__githubhover'>
+                      code
+                    </Button>
+                  </div>
                 </div>
               </Grid>
             </Grid>
