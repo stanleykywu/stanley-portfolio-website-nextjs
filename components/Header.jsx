@@ -27,14 +27,14 @@ const Header = () => {
             <Grid item xs={4}>
               <List sx={{ paddingLeft: "0px", marginLeft: "0px" }}>
                 <ListItem>
-                  <i aria-hidden="true" style={{ marginRight: "5px" }}>
+                  <i aria-hidden="true" style={{ display: "inline-block", width: "1.5em" }}>
                     <FontAwesomeIcon icon={faLocationDot} style={{ color: "#005587" }}></FontAwesomeIcon>
                   </i>
                   Chicago, IL
                 </ListItem>
                 <ListItem>
                   <a href="/static/cv.pdf" target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>
-                    <i style={{ marginRight: "5px" }}>
+                    <i style={{ display: "inline-block", width: "1.5em" }}>
                       <FontAwesomeIcon icon={faFilePdf} style={{ color: "#005587" }}></FontAwesomeIcon>
                     </i>
                     CV
@@ -42,7 +42,7 @@ const Header = () => {
                 </ListItem>
                 <ListItem>
                   <a href='https://scholar.google.com/citations?user=wkis3pgAAAAJ&hl=en' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>
-                    <i style={{ marginRight: "5px" }}>
+                    <i style={{ display: "inline-block", width: "1.5em" }}>
                       <FontAwesomeIcon icon={faGraduationCap} style={{ color: "#005587" }}></FontAwesomeIcon>
                     </i>
                     Google Scholar
@@ -54,7 +54,7 @@ const Header = () => {
               <List>
                 <ListItem>
                   <a href='https://linkedin.com/in/stanleykywu' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>
-                    <i style={{ marginRight: "5px" }}>
+                    <i style={{ display: "inline-block", width: "1.5em" }}>
                       <FontAwesomeIcon icon={faLinkedin} style={{ color: "#0077B5" }}></FontAwesomeIcon>
                     </i>
                     LinkedIn
@@ -62,7 +62,7 @@ const Header = () => {
                 </ListItem>
                 <ListItem>
                   <a href='https://github.com/stanleykywu' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>
-                    <i style={{ marginRight: "5px" }}>
+                    <i style={{ display: "inline-block", width: "1.5em" }}>
                       <FontAwesomeIcon icon={faGithub} style={{ color: "black" }}></FontAwesomeIcon>
                     </i>
                     GitHub
@@ -70,7 +70,7 @@ const Header = () => {
                 </ListItem>
                 <ListItem>
                   <a href='https://twitter.com/the_stanleywu' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>
-                    <i style={{ marginRight: "5px" }}>
+                    <i style={{ display: "inline-block", width: "1.5em" }}>
                       <FontAwesomeIcon icon={faXTwitter} style={{ color: "black" }}></FontAwesomeIcon>
                     </i>
                     Twitter

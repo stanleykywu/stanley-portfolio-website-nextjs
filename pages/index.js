@@ -2,7 +2,6 @@ import Header from '../components/Header'
 import Head from 'next/head';
 import Research from '../components/Research'
 import CssBaseline from "@mui/material/CssBaseline";
-import InteractiveButton from '../components/InteractiveButton';
 import { createTheme, ThemeProvider } from '@mui/material/styles'
 
 const theme = createTheme({
@@ -42,7 +41,6 @@ function Home() {
         <CssBaseline />
         <Header />
         <Research />
-        <InteractiveButton />
       </ThemeProvider>
     </>
   )
