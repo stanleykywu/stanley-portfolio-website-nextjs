@@ -17,7 +17,7 @@ export const PAPERS = [
   {
     year: 2026,
     selected: true,
-    summary: "using a T2I model's image output distribution to determine whether it is derived from an existing model via fine-tuning.",
+    summary: "using a T2I model's image output distribution to determine whether it is derived from an existing model.",
     title: 'Identifying Provenance of Generative Text-to-Image Models',
     href: 'https://www.usenix.org/conference/usenixsecurity26/presentation/ha',
     authors: <>Anna Yoo Jeong Ha, Wenxin Ding, <b>Stanley Wu</b>, Shawn Shan, Haitao Zheng, Ben Y. Zhao</>,
@@ -30,7 +30,7 @@ export const PAPERS = [
   {
     year: 2025,
     selected: true,
-    summary: "T2I model training pipelines can be poisoned via adversarial examples that cause automatic VLM captioning systems to produce wrong text.",
+    summary: "T2I model training pipelines can be poisoned by leveraging image adversarial attacks that cause VLM captioning to produce inaccurate text.",
     title: 'On the Feasibility of Poisoning Text-to-Image AI Models via Adversarial Mislabeling',
     href: 'https://arxiv.org/abs/2506.21874',
     authors: <><b>Stanley Wu</b>, Ronik Bhaskar, Anna Yoo Jeong Ha, Shawn Shan, Haitao Zheng, Ben Y. Zhao</>,

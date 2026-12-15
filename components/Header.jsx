@@ -83,12 +83,12 @@ const Header = () => {
             I am a 4th year Ph.D. student at the University of Chicago <a href='https://sandlab.cs.uchicago.edu/' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>SAND Lab</a>, co-advised by <a href='https://people.cs.uchicago.edu/~ravenben/' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>Ben Zhao</a> and <a href='https://people.cs.uchicago.edu/~htzheng/' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>Heather Zheng</a>. My work is supported by the National Science Foundation's Graduate Research Fellowship (GRFP), which I received in 2024.
           </p>
           <p align="left">
-            My primary academic interest lie in adversarial machine learning, with a particular focus on security issues with generative AI. Recently, I have been studying the safety limitations of generative models, and developing methods to protect human creatives against intrusive training.
+            My research uses empirical evaluation and techniques to study security issues with generative AI, and more recently, how generative AI impacts human creatives in online ecosystems. I am currently interested in measurement studies on AI usage/detection on media platforms (like music streaming), and methods to protect humans against intrusive data collection and training.
           </p>
           <p>
-            I received my bachelors in computer science from Northeastern University in 2023, during which I was very fortunate to work with <a href='https://www.ccs.neu.edu/home/alina/' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>Alina Oprea</a>, and <a href='https://jonathan-ullman.github.io/' target="_blank" rel="noreferrer" style={{ textDecoration: 'underline', color: 'black' }}>Jonathan Ullman</a>. Before UChicago, I spent an excellent year working as a data scientist for Klaviyo.
+            Recently, I spent a summer at Qualcomm researching on-device AI audio detection. In summer 2027, I will be joining YouTube's Trust & Safety team to develop better methods for detecting AI music.
           </p>
-          <p><b>Email:</b> stanleywu+w <b>AT</b> cs <b>DOT</b> uchicago <b>DOT</b> edu</p>
+          <p><b>Email:</b> stanleywu <b>AT</b> uchicago <b>DOT</b> edu</p>
         </Grid>
       </Grid>
     </Container>
