@@ -5,7 +5,7 @@ export const PAPERS = [
   {
     year: 2026,
     selected: true,
-    summary: "we analyzed over 185 million Spotify tracks to see how much AI music is on music streaming platforms (Hint: it's over 50% now!).",
+    summary: "we analyzed over 185 million Spotify tracks to see how much AI music is on music streaming platforms (Hint: it's over 50% of new songs now!).",
     title: 'An Empirical Analysis of AI Slop in Music Streaming',
     href: 'https://arxiv.org/abs/2606.18052',
     authors: <><b>Stanley Wu</b>, Josephine Passananti, Viresh Mittal, Wenxin Ding, Haitao Zheng, Ben Y. Zhao</>,
